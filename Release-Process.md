@@ -43,7 +43,7 @@ It may take a few minutes for the package index to update.
 $ python3 -m venv env
 $ source env/bin/activate
 # replace [new version] with the actual version:
-$ pip install 'livekit-server-sdk-python==[new version]'
+$ pip install -i https://test.pypi.org/simple/ 'livekit-server-sdk-python==[new version]'
 ```
 
 ### Upload to PyPi
