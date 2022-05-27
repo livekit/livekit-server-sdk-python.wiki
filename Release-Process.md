@@ -69,6 +69,6 @@ $ twine upload dist/livekit_server_sdk_python-0.3.0*
 
 Using GitHub CLI:
 ```sh
-$ gh release create v0.3.0 dist/livekit_server_sdk_python-0.3.0*
+$ gh release create v0.3.0 --generate-notes dist/livekit_server_sdk_python-0.3.0*
 ```
 This creates the release from the tag and uploads the build files in one command.
