@@ -34,7 +34,7 @@ Commit and tag the release:
 ```sh
 git commit -am 'Release v0.3.0'
 git tag -a v0.3.0 -m 'v0.3.0'
-git push origin v0.3.0
+git push --atomic origin main v0.3.0
 ```
 
 
