@@ -5,11 +5,6 @@
 -__version__ = "0.2.0"
 +__version__ = "0.3.0"
 ```
-`setup.cfg`:
-```diff
--version = 0.2.0
-+version = 0.3.0
-```
 
 ### Update CHANGES.md
 
@@ -17,7 +12,6 @@ Add a new version header under `[Unreleased]` with today's date
 ```diff
 ## [Unreleased]
 
-+
 + ## [0.3.0] - 2022-05-27
 ```
 
